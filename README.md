@@ -1,5 +1,7 @@
 # Titanic Survival
 
+[![CI](https://github.com/hesenbeyy/TitanicSurvival/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hesenbeyy/TitanicSurvival/actions/workflows/ci.yml)
+
 How well can three passenger details predict survival on the Titanic? A logistic regression model using **passenger class, age and sex** correctly classified **140 of 179** passengers on a held-out sample.
 
 [Read the analysis and see the plots](notebooks/01_data_exploration.ipynb) · [Get the data from Kaggle](https://www.kaggle.com/competitions/titanic/data)
